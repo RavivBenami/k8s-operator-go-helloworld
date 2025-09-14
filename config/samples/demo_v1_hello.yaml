@@ -1,0 +1,9 @@
+apiVersion: demo.mydomain.com/v1
+kind: Hello
+metadata:
+  labels:
+    app.kubernetes.io/name: hello-operator
+    app.kubernetes.io/managed-by: kustomize
+  name: hello-sample
+spec:
+  message: "Hello kubernetes operator from MAC!"
